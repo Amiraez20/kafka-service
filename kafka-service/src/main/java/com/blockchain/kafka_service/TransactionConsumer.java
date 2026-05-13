@@ -18,6 +18,7 @@ public class TransactionConsumer {
             System.out.println("  Vers   : " + event.getToAddress());
             System.out.println("  Montant: " + event.getAmount() + " BTC");
             System.out.println("  Status : " + event.getStatus());
+            // TODO Membre 4 : sauvegarder dans MongoDB ici
         } catch (Exception e) {
             System.out.println("Erreur lecture transaction : " + e.getMessage());
         }
@@ -30,6 +31,7 @@ public class TransactionConsumer {
             System.out.println("=== WALLET CRÉÉ ===");
             System.out.println("  Adresse: " + event.getAddress());
             System.out.println("  Label  : " + event.getLabel());
+            // TODO Membre 4 : sauvegarder dans MongoDB ici
         } catch (Exception e) {
             System.out.println("Erreur lecture wallet : " + e.getMessage());
         }
@@ -42,6 +44,7 @@ public class TransactionConsumer {
             System.out.println("=== BALANCE CONSULTÉE ===");
             System.out.println("  Adresse: " + event.getAddress());
             System.out.println("  Balance: " + event.getBalance() + " BTC");
+            // TODO Membre 4 : sauvegarder dans MongoDB ici
         } catch (Exception e) {
             System.out.println("Erreur lecture balance : " + e.getMessage());
         }
