@@ -1,0 +1,15 @@
+com\blockchain\blockchain_service\service\KafkaProducerService.class
+com\blockchain\blockchain_service\dto\WalletResponse.class
+com\blockchain\blockchain_service\dto\BalanceResponse.class
+com\blockchain\blockchain_service\dto\EncryptMessageRequest.class
+com\blockchain\blockchain_service\events\BalanceCheckedEvent.class
+com\blockchain\blockchain_service\dto\SendTransactionRequest.class
+com\blockchain\blockchain_service\events\TransactionEvent.class
+com\blockchain\blockchain_service\config\GlobalExceptionHandler.class
+com\blockchain\blockchain_service\config\BitcoinJConfig.class
+com\blockchain\blockchain_service\service\BitcoinService.class
+com\blockchain\blockchain_service\BlockchainServiceApplication.class
+com\blockchain\blockchain_service\controller\BlockchainController.class
+com\blockchain\blockchain_service\dto\TransactionResponse.class
+com\blockchain\blockchain_service\events\WalletCreatedEvent.class
+com\blockchain\blockchain_service\dto\MessageCryptResponse.class
