@@ -1,0 +1,69 @@
+<div class="balance-container">
+
+  <div class="topbar">
+    <button class="back-btn" routerLink="/dashboard">← Retour</button>
+    <div class="logo">Ma Balance</div>
+  </div>
+
+  <div *ngIf="loading" class="loading">
+    <p>Chargement...</p>
+  </div>
+
+  <div *ngIf="error" class="error-msg">
+    <p>{{ error }}</p>
+  </div>
+
+  <div *ngIf="!loading">
+
+    <div class="main-card">
+      <p class="label">Solde total</p>
+      <h1 class="btc-amount">{{ balance }} BTC</h1>
+      <p class="usd-amount">≈ {{ balanceUsd }} USD</p>
+      <div class="divider"></div>
+      <div class="wallet-row">
+        <span class="wallet-label">Adresse wallet</span>
+        <span class="wallet-addr">{{ address | slice:0:10 }}...{{ address | slice:-6 }}</span>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <p class="stat-label">Total reçu</p>
+        <p class="stat-val green">+{{ totalReceived }} BTC</p>
+      </div>
+      <div class="stat-box">
+        <p class="stat-label">Total envoyé</p>
+        <p class="stat-val red">-{{ totalSent }} BTC</p>
+      </div>
+      <div class="stat-box">
+        <p class="stat-label">Transactions</p>
+        <p class="stat-val">{{ txCount }}</p>
+      </div>
+      <div class="stat-box">
+        <p class="stat-label">Réseau</p>
+        <p class="stat-val blue">TestNet</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Détail du wallet</h3>
+      <div class="detail-row">
+        <span class="detail-label">Statut</span>
+        <span class="badge active">Actif</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Type</span>
+        <span class="detail-val">SegWit (bech32)</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Réseau</span>
+        <span class="detail-val">Bitcoin TestNet</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Créé le</span>
+        <span class="detail-val">12 Mai 2026</span>
+      </div>
+    </div>
+
+  </div>
+</div>
